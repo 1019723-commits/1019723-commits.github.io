@@ -1,0 +1,43 @@
+:root{--bg:#1d120b;--panel:#2b1b11;--line:#0e0805;--orange:#ee7230;--brown:#843511;--text:#f6eadf;--muted:#c9b5a3}
+*{box-sizing:border-box;margin:0}
+body{font-family:"Trebuchet MS",Verdana,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+a{color:inherit}
+nav{display:flex;flex-wrap:wrap;gap:10px;padding:16px 5%;background:var(--panel);border-bottom:2px solid var(--line);position:sticky;top:0;z-index:5}
+nav a{background:var(--orange);color:#fff;text-decoration:none;padding:8px 18px;border:1.5px solid var(--line);border-radius:12px;font-size:.95rem;transition:background .2s}
+nav a:hover,nav a:focus-visible{background:#ff8a4d;outline:2px solid #fff}
+nav a.active{background:var(--brown)}
+nav a.logo{font-weight:bold;letter-spacing:.5px;margin-right:auto}
+main{max-width:1100px;margin:0 auto;padding:36px 5% 60px}
+h1{font-family:Impact,"Arial Black",sans-serif;font-size:clamp(2.2rem,6vw,4rem);letter-spacing:1px;line-height:1.05;margin-bottom:12px}
+h2{font-size:1.4rem;margin:30px 0 12px}
+p{max-width:65ch;color:var(--muted)}
+.hero{padding:30px 0 10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px;margin-top:20px}
+.card{background:var(--panel);border:1.5px solid var(--line);border-radius:14px;overflow:hidden;cursor:pointer;transition:transform .2s}
+.card:hover{transform:translateY(-4px)}
+.card .art{height:150px;display:flex;align-items:flex-end;padding:12px;font-weight:bold;font-size:1.1rem;color:#fff;background-size:cover;background-position:center}
+.card .info{padding:12px 14px;font-size:.9rem;color:var(--muted)}
+.card img{width:100%;height:150px;object-fit:cover;display:block}
+.tags{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}
+.tags button,.btn{background:var(--orange);color:#fff;border:1.5px solid var(--line);border-radius:12px;padding:8px 18px;font:inherit;cursor:pointer}
+.tags button.on{background:var(--brown)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center;margin-top:20px}
+.banner{height:300px;border-radius:16px;border:1.5px solid var(--line);display:flex;align-items:flex-end;padding:20px;font-family:Impact,sans-serif;font-size:2.4rem;color:#fff;background-size:cover;background-position:center}
+form,.contact{background:var(--panel);border:1.5px solid var(--line);border-radius:16px;padding:24px;max-width:520px;margin-top:20px}
+label{display:block;margin:12px 0 4px;font-size:.9rem}
+input,textarea{width:100%;padding:10px;border-radius:10px;border:1.5px solid var(--line);background:#120a05;color:var(--text);font:inherit}
+.stars button{background:none;border:0;font-size:2rem;color:#5b4636;cursor:pointer}
+.stars button.on{color:var(--orange)}
+#msg{margin-top:12px;color:var(--orange)}
+.fb{border-left:4px solid var(--orange);background:var(--panel);padding:10px 14px;margin-top:12px;border-radius:0 10px 10px 0;max-width:520px}
+#lightbox{position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;align-items:center;justify-content:center;z-index:10;padding:20px}
+#lightbox.open{display:flex}
+#lightbox div{max-width:700px;width:100%;height:60vh;border-radius:16px;display:flex;align-items:flex-end;padding:24px;font-size:2rem;font-weight:bold;color:#fff;background-size:cover;background-position:center}
+.g1{background-image:linear-gradient(135deg,#ee7230,#843511)}.g2{background-image:linear-gradient(135deg,#2f6f5e,#0d2a24)}.g3{background-image:linear-gradient(135deg,#7a3fa0,#26103a)}.g4{background-image:linear-gradient(135deg,#2c5ea8,#0d1f3d)}.g5{background-image:linear-gradient(135deg,#b3263e,#3a0a14)}.g6{background-image:linear-gradient(135deg,#6b8f2a,#1f2a0c)}
+footer{text-align:center;padding:24px;color:var(--muted);border-top:2px solid var(--line);font-size:.85rem}
+@media(max-width:700px){.split{grid-template-columns:1fr}nav a.logo{width:100%;text-align:center}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+img.wide{width:100%;max-width:100%;height:auto;border-radius:16px;border:1.5px solid var(--line);display:block;margin:14px 0}
+img.icon{width:64px;height:64px;object-fit:contain;filter:invert(1);mix-blend-mode:screen;margin:14px 0 0 14px;display:block}
+.card .art[style*="height:auto"]{padding:6px 14px 14px}
