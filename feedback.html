@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Feedback | Game Play</title><link rel="stylesheet" href="css/style.css"></head><body>
+<main><h1>Feedback</h1><img class="wide" src="images/feedback.jpg" alt="Feedback in game design" style="max-width:520px;margin:10px 0 16px"><p>Tell us what works and what to improve. Your ideas help shape the next games.</p>
+<form id="fbForm"><label for="name">Your name</label><input id="name" name="name" required>
+<label>Rating</label><div class="stars" role="group" aria-label="Rating"><button type="button" aria-label="1 star">★</button><button type="button" aria-label="2 stars">★</button><button type="button" aria-label="3 stars">★</button><button type="button" aria-label="4 stars">★</button><button type="button" aria-label="5 stars">★</button></div>
+<label for="message">Message</label><textarea id="message" name="message" rows="4" required></textarea>
+<p id="msg" role="status"></p><button class="btn" style="margin-top:12px">Send feedback</button></form>
+<h2>Recent feedback</h2><div id="fbList"></div></main>
+<script src="js/script.js"></script></body></html>
